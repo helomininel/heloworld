@@ -101,6 +101,8 @@ const craftCollection = defineCollection({
       desc: z.string(),
       alt: z.string().optional(),
       image: image().optional(),
+      /** Which part of the photo the list card shows (CSS object-position). */
+      cardPosition: z.string().optional(),
       gallery: z.array(image()).optional(),
     }),
 });
