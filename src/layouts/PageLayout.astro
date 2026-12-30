@@ -48,7 +48,7 @@ const navClass = (href: string, active = isCurrent(href)) =>
 // Language switch: links between the EN and PT versions of the current page.
 // PT variants exist for the top-level pages in PT_PAGES, and for recipe detail
 // pages (their slugs are language-independent, so /recipes/<id> always has a
-// /pt/recipes/<id> twin). Everything else (about, privacy, …) falls back to the
+// /pt/recipes/<id> twin). Everything else (privacy, terms, …) falls back to the
 // PT home instead of a dead link.
 const PT_PAGES = new Set(['/', '/recipes', '/crochet', '/data', '/blog', '/travel']);
 const base = SITE.base || '';
