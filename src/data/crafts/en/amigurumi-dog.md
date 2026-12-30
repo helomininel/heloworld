@@ -1,8 +1,9 @@
 ---
-title: 'Amigurumi Dog — Crochet Pattern'
+title: 'Amigurumi: Dachshund Dog Crochet Pattern'
 category: 'crochet'
-desc: 'A crochet amigurumi dog pattern, worked in the round with step-by-step instructions.'
-alt: 'Crochet amigurumi dog'
+desc: 'A crochet amigurumi Dachshund dog pattern, worked in the round with step-by-step instructions.'
+alt: 'Crochet amigurumi Dachshund dog'
+image: '../../../assets/images/crafts/amigurumi-dog.webp'
 ---
 
 ## Abbreviations

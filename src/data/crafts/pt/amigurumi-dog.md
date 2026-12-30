@@ -1,8 +1,9 @@
 ---
-title: 'Amigurumi Cão — Padrão de Crochê'
+title: 'Amigurumi: Padrão de Crochê Cão Salsicha'
 category: 'crochet'
-desc: 'Modelo que utiliza termos de crochê portugueses.'
-alt: 'Amigurumi cão de crochê'
+desc: 'Padrão de crochê para amigurumi de salsichinha, com instruções detalhadas.'
+alt: 'Amigurumi cão salsicha de crochê'
+image: '../../../assets/images/crafts/amigurumi-dog.webp'
 ---
 
 ## Abreviaturas
