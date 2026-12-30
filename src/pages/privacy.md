@@ -5,11 +5,11 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 _Last updated_: October 28, 2026
 
-This Privacy Policy describes how [helomininel.github.io/heloworld/](https://helomininel.github.io/heloworld/) ("the Site") handles information. The Site is a personal portfolio and has no accounts, no user-to-user messaging, and no forms that collect or transmit personal data to a third-party service.
+This Privacy Policy describes how [itsheloworld.com](https://itsheloworld.com/) ("the Site") handles information. The Site is a personal portfolio and has no accounts, no user-to-user messaging, and no forms that collect or transmit personal data to a third-party service.
 
 ## Who runs the Site
 
-The Site is published by Heloisa ("Helo") through GitHub Pages (helomininel). You can reach me via the contact links on the [home page](https://helomininel.github.io/heloworld/#connect) (LinkedIn or GitHub).
+The Site is published by Heloisa ("Helo") through GitHub Pages (helomininel). You can reach me via the contact links on the [home page](https://itsheloworld.com/#connect) (LinkedIn or GitHub).
 
 ## What is collected
 

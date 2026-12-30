@@ -2,7 +2,7 @@
 
 Helo's corner of the internet — a personal portfolio & craft hub where data projects, recipes, and little adventures live side by side.
 
-**Live site:** https://helomininel.github.io/heloworld/
+**Live site:** https://itsheloworld.com/
 
 ## What's inside
 
@@ -37,7 +37,7 @@ git config core.hooksPath .githooks
 
 ## Deployment
 
-Deployed to **GitHub Pages** from `main` via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) — merges to `main` build and publish automatically. The site runs under the base path `/heloworld/`, configured in `src/config.yaml`.
+Deployed to **GitHub Pages** from `main` via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) — merges to `main` build and publish automatically. The site is served from the custom domain `itsheloworld.com` at the root path (`/`), configured in `src/config.yaml` (which overrides `site`/`base` in `astro.config.ts`).
 
 ## Credits
 
