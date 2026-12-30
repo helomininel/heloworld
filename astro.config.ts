@@ -156,6 +156,6 @@ export default defineConfig({
     },
   },
 
-  site: 'https://helomininel.github.io',
-  base: '/heloworld',
+  site: 'https://itsheloworld.com',
+  base: '/',
 });
