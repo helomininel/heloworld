@@ -55,8 +55,8 @@ const homeHref = getPermalink(lang === 'pt' ? '/pt' : '/');
     <p class="text-base md:text-lg text-[#2E2825] leading-relaxed">{data.desc}</p>
     {
       data.image && (
-        <div class="rounded-lg overflow-hidden shadow-md">
-          <img class="w-full max-h-[480px] object-cover" src={data.image.src} alt={data.alt ?? data.title} />
+        <div class="w-fit max-w-full mx-auto rounded-lg overflow-hidden shadow-md">
+          <img class="block w-auto h-auto max-w-full max-h-[480px]" src={data.image.src} alt={data.alt ?? data.title} />
         </div>
       )
     }

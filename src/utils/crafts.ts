@@ -1,13 +1,13 @@
 import type { Lang } from '~/i18n/content';
 
-/** Category ids used in craft frontmatter. Add new ones here (e.g. clay) and in `craftCategories`. */
-export const craftCategoryIds = ['crochet'] as const;
+/** Category ids used in craft frontmatter. Add new ones here and in `craftCategories`. */
+export const craftCategoryIds = ['crochet', 'clay'] as const;
 
 export type CraftCategory = (typeof craftCategoryIds)[number];
 
 export const craftCategories: Record<Lang, Record<CraftCategory, string>> = {
-  en: { crochet: 'Crochet' },
-  pt: { crochet: 'Crochê' },
+  en: { crochet: 'Crochet', clay: 'Clay' },
+  pt: { crochet: 'Crochê', clay: 'Argila' },
 };
 
 export const craftsCopy = {
@@ -17,15 +17,16 @@ export const craftsCopy = {
     backToCrafts: 'Back to Crafts',
     pill: 'Made by Hand',
     title: 'Crafts & DIY',
-    intro: 'Crochet patterns and handmade projects, written up so you can make them too.',
-    patterns: 'Patterns',
+    intro: 'Crochet patterns, clay pieces and other handmade projects, shared so you can make your own.',
+    projects: 'Projects',
     categories: 'Categories',
-    searchPlaceholder: 'Search by pattern or description...',
+    searchPlaceholder: 'Search by project or description...',
     all: 'All',
     viewPattern: 'View Pattern',
-    empty: 'No patterns found. Try a different search or filter.',
+    viewProject: 'View Project',
+    empty: 'No projects found. Try a different search or filter.',
     metaTitle: 'Crafts & DIY',
-    metaDescription: 'Crochet patterns and handmade projects. Patterns I designed and made, shared step by step.',
+    metaDescription: 'Crochet patterns, air dry clay pieces and other handmade projects.',
   },
   pt: {
     home: 'Início',
@@ -33,14 +34,15 @@ export const craftsCopy = {
     backToCrafts: 'Voltar para Artesanato',
     pill: 'Feito à mão',
     title: 'Arte & Artesanato',
-    intro: 'Gráficos de crochê e projetos feitos à mão, escritos para você fazer também.',
-    patterns: 'Gráficos',
+    intro: 'Gráficos de crochê, peças de argila e outros projetos feitos à mão, para você fazer os seus também.',
+    projects: 'Projetos',
     categories: 'Categorias',
-    searchPlaceholder: 'Pesquisar por gráfico ou descrição...',
+    searchPlaceholder: 'Pesquisar por projeto ou descrição...',
     all: 'Todos',
     viewPattern: 'Ver gráfico',
-    empty: 'Nenhum gráfico encontrado. Tente outra pesquisa ou filtro.',
+    viewProject: 'Ver projeto',
+    empty: 'Nenhum projeto encontrado. Tente outra pesquisa ou filtro.',
     metaTitle: 'Arte & Artesanato',
-    metaDescription: 'Gráficos de crochê e projetos feitos à mão. Padrões criados por mim, passo a passo.',
+    metaDescription: 'Gráficos de crochê, peças de argila que seca ao ar e outros projetos feitos à mão.',
   },
 } as const;
