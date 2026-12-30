@@ -7,7 +7,7 @@ _Last updated_: October 28, 2026
 
 ## 1. About these terms
 
-These Terms and Conditions govern your use of [helomininel.github.io/heloworld/](https://helomininel.github.io/heloworld/) ("the Site"), a personal portfolio published by Heloisa ("Helo"). By accessing or using the Site, you agree to these terms.
+These Terms and Conditions govern your use of [itsheloworld.com](https://itsheloworld.com/) ("the Site"), a personal portfolio published by Heloisa ("Helo"). By accessing or using the Site, you agree to these terms.
 
 ## 2. Use of the content
 
@@ -27,4 +27,4 @@ The Site links to external sites (for example GitHub, LinkedIn, or credited reci
 
 ## 6. Contact
 
-Questions about these terms can be sent via the contact links on the [home page](https://helomininel.github.io/heloworld/#connect).
+Questions about these terms can be sent via the contact links on the [home page](https://itsheloworld.com/#connect).
