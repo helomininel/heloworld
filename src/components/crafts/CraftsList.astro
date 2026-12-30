@@ -89,7 +89,7 @@ const filters = [{ id: 'all', label: copy.all }, ...craftCategoryIds.map((id) =>
               {c.data.image ? (
                 <img
                   alt={c.data.alt ?? c.data.title}
-                  class="w-full h-full object-cover"
+                  class="w-full h-full object-cover object-[50%_15%]"
                   loading="lazy"
                   src={c.data.image.src}
                 />
