@@ -15,7 +15,7 @@ export const headerData = {
     },
     {
       text: 'About me',
-      href: getPermalink('/about'),
+      href: `${getPermalink('/')}#about`,
     },
     {
       text: 'Data',
@@ -55,7 +55,7 @@ export const footerData = {
     },
     {
       title: 'About',
-      links: [{ text: 'About me', href: getPermalink('/about') }],
+      links: [{ text: 'About me', href: `${getPermalink('/')}#about` }],
     },
   ],
   secondaryLinks: [
