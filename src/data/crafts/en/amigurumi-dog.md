@@ -175,4 +175,4 @@ For the bow tie, use red (rd).
 1. Chain 61.
 2. Row 1: starting in the second chain from the hook, 60 sc (60)
 3. Rows 2–3: ch 1, 60 sc.
-4. Fasten off. Weave the ends inside and wrap the bow tie around the neck. Use black (bk) yarn to embroider the eyes.
+4. Fasten off. Weave the ends inside and tie the bow tie around the neck. Use black (bk) yarn to embroider the eyes.
