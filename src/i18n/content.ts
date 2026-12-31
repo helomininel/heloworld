@@ -1,12 +1,4 @@
-/**
- * Client-side translations for the EN/PT toggle in the header.
- *
- * Elements opt in with `data-i18n="key"` (textContent) or
- * `data-i18n-html="key"` (innerHTML, for keys that contain markup).
- * The chosen language is persisted in localStorage under `hw-lang`.
- */
-
-export const LANG_STORAGE_KEY = 'hw-lang';
+/** Shared EN/PT copy. Each language has its own pages: EN at `/`, PT at `/pt`. */
 
 export type Lang = 'en' | 'pt';
 
@@ -137,5 +129,3 @@ export const translations: Record<Lang, Record<string, string>> = {
       'Tem uma pergunta sobre dados, uma dica de receita, uma ideia de artesanato ou quer só dizer oi?<br />Adoraria ouvir de você.',
   },
 };
-
-export const getLang = (): Lang => ((localStorage.getItem(LANG_STORAGE_KEY) as Lang) === 'pt' ? 'pt' : 'en');

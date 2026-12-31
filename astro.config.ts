@@ -48,15 +48,6 @@ export default defineConfig({
     },
     {
       provider: fontProviders.fontsource(),
-      name: 'Montserrat',
-      cssVariable: '--font-montserrat',
-      weights: ['100 900'],
-      styles: ['normal'],
-      subsets: ['latin'],
-      fallbacks: ['sans-serif'],
-    },
-    {
-      provider: fontProviders.fontsource(),
       name: 'Outfit',
       cssVariable: '--font-outfit',
       weights: ['300 800'],
@@ -67,24 +58,16 @@ export default defineConfig({
   ],
 
   integrations: [
-    sitemap(),
+    sitemap({
+      // The blog has no posts yet; drop this filter once it does.
+      filter: (page) => !/^\/(pt\/)?blog\/?$/.test(new URL(page).pathname),
+    }),
     mdx(),
     icon({
       // Local SVG icons (used as <Icon name="file-name" />) live next to the other assets.
       iconDir: 'src/assets/icons',
       include: {
         tabler: ['*'],
-        'flat-color-icons': [
-          'template',
-          'gallery',
-          'approval',
-          'document',
-          'advertising',
-          'currency-exchange',
-          'voice-presentation',
-          'business-contact',
-          'database',
-        ],
       },
     }),
 
