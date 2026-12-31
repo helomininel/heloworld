@@ -172,3 +172,7 @@ Para a gravata, use o fio vermelho (vm).
 2. Fila 1: começando na segunda corrente a partir da agulha, faça 60 pb (60)
 3. Filas 2–3: 1 corr, 60 pb.
 4. Arremate. Costure as pontas para dentro e amarre em volta do pescoço. Use o fio preto (pt) para bordar os olhos.
+
+## Fontes
+
+Este padrão vem do "Home Creation Kit de Ganchillo / Kit de Croché", comprado no Aldi em Portugal.

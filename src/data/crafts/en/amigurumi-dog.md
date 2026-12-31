@@ -75,7 +75,7 @@ For the tail, use beige (be).
 6. Rounds 11–14: 1 sc in each st (8)
 7. Round 15: [3 sc, inc] x 2 (10)
 8. Rounds 16–18: 1 sc in each st (10)
-9. Stuff lightly, fasten off and sew to the end of the body.
+9. Fasten off and sew to the end of the body.
 
 ## Back Legs (make 2)
 
@@ -176,3 +176,7 @@ For the bow tie, use red (rd).
 2. Row 1: starting in the second chain from the hook, 60 sc (60)
 3. Rows 2–3: ch 1, 60 sc.
 4. Fasten off. Weave the ends inside and tie the bow tie around the neck. Use black (bk) yarn to embroider the eyes.
+
+## Sources
+
+This pattern comes from the "Home Creation Kit de Ganchillo / Kit de Croché", bought at Aldi in Portugal.
