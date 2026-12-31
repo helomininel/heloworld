@@ -45,7 +45,7 @@ image: '../../../assets/images/recipes/pumpkin-cupcake.webp'
 4. **Combinar.** Adicione os ingredientes líquidos aos ingredientes secos e misture delicadamente até não haver mais farinha seca.
 5. **Levar os Cupcakes ao Forno.** Distribua a massa uniformemente pelas 12 forminhas, enchendo cada uma até cerca de dois terços da sua capacidade. Leve ao forno por 20–22 minutos, ou até que um palito inserido no centro saia limpo. Deixe esfriar completamente antes de colocar a cobertura.
 6. **Preparar a Cobertura de Cream Cheese.** Certifique-se de que o cream cheese e a manteiga estão em temperatura ambiente. Bata-os juntos, em velocidade média-baixa, por 1–2 minutos, até obter um creme suave, raspando as laterais da tigela sempre que necessário.
-7. **Adicionar o Açúcar e os Aromas.** Peneire o açúcar de confeiteiro e adicione o extrato de baunilha. Bata em velocidade baixa até incorporar e, em seguida, aumente para velocidade média-alta por mais 1–2 minutos, até obter um creme leve e fofo. Adicione um pouco de suco de limão e misture brevemente.
+7. **Adicionar o Açúcar e os Aromas.** Peneire o açúcar e adicione o extrato de baunilha. Bata em velocidade baixa até incorporar e, em seguida, aumente para velocidade média-alta por mais 1–2 minutos, até obter um creme leve e fofo. Adicione um pouco de suco de limão e misture brevemente.
 8. **Decorar e Servir.** Quando os cupcakes estiverem completamente frios, espalhe a cobertura por cima ou use um saco de confeitar para decorá-los. Sirva imediatamente ou conserve na geladeira até o momento de servir.
 
 ## Dicas e Notas
