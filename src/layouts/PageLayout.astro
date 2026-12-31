@@ -17,9 +17,7 @@ const { metadata, lang = 'en' } = Astro.props;
 
 const t = translations[lang];
 
-// Locale-aware internal hrefs (the `data`/`travel` sections don't have PT
-// translations yet, so they go to the PT blog placeholder instead of
-// switching the visitor back to English).
+// Locale-aware internal hrefs: every section has a PT version under `/pt`.
 const locale = (path: string) => (lang === 'pt' ? `/pt${path === '/' ? '' : path}` : path);
 const homeHref = getPermalink(locale('/'));
 const aboutHref = `${homeHref}#about`;
@@ -67,7 +65,7 @@ const ptHref = isPT
     : getPermalink('/pt');
 ---
 
-<Layout metadata={metadata}>
+<Layout metadata={metadata} lang={lang}>
   <slot name="head" slot="head" />
   <header class="w-full bg-[#FFF8F6]/95 backdrop-blur-md sticky top-0 z-50 border-b border-[#F6D3C6]/60 transition-all">
     <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">

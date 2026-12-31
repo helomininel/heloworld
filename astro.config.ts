@@ -48,15 +48,6 @@ export default defineConfig({
     },
     {
       provider: fontProviders.fontsource(),
-      name: 'Montserrat',
-      cssVariable: '--font-montserrat',
-      weights: ['100 900'],
-      styles: ['normal'],
-      subsets: ['latin'],
-      fallbacks: ['sans-serif'],
-    },
-    {
-      provider: fontProviders.fontsource(),
       name: 'Outfit',
       cssVariable: '--font-outfit',
       weights: ['300 800'],
@@ -74,17 +65,6 @@ export default defineConfig({
       iconDir: 'src/assets/icons',
       include: {
         tabler: ['*'],
-        'flat-color-icons': [
-          'template',
-          'gallery',
-          'approval',
-          'document',
-          'advertising',
-          'currency-exchange',
-          'voice-presentation',
-          'business-contact',
-          'database',
-        ],
       },
     }),
 

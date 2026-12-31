@@ -17,18 +17,26 @@ import Intersect from '~/components/common/Intersect.astro';
 // Comment the line below to disable View Transitions
 import { ClientRouter } from 'astro:transitions';
 
+import type { Lang } from '~/i18n/content';
 import type { MetaData as MetaDataType } from '~/types';
 
 export interface Props {
   metadata?: MetaDataType;
+  /** Page language; defaults to the site language in `src/config.yaml`. */
+  lang?: Lang;
 }
 
-const { metadata = {} } = Astro.props;
+const { metadata = {}, lang } = Astro.props;
 const { language, textDirection } = I18N;
+
+// The Portuguese copy is Brazilian, so say so: screen readers pick their voice from this.
+const isPT = lang === 'pt';
+const htmlLang = isPT ? 'pt-BR' : language;
+const pageMetadata = isPT ? { ...metadata, openGraph: { locale: 'pt_BR', ...metadata.openGraph } } : metadata;
 ---
 
 <!doctype html>
-<html lang={language} dir={textDirection} class="2xl:text-[20px]">
+<html lang={htmlLang} dir={textDirection} class="2xl:text-[20px]">
   <head>
     <CommonMeta />
     <Favicons />
@@ -36,15 +44,13 @@ const { language, textDirection } = I18N;
     <Font cssVariable="--font-outfit" preload />
     <CustomStyles />
     <ApplyColorMode />
-    <Metadata {...metadata} />
+    <Metadata {...pageMetadata} />
     <SiteVerification />
     <Analytics />
     <link
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
       rel="stylesheet"
     />
-
-    <link rel="preconnect" href="https://images.unsplash.com" />
 
     <!-- Comment the line below to disable View Transitions -->
     <ClientRouter fallback="swap" />
