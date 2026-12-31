@@ -58,7 +58,10 @@ export default defineConfig({
   ],
 
   integrations: [
-    sitemap(),
+    sitemap({
+      // The blog has no posts yet; drop this filter once it does.
+      filter: (page) => !/^\/(pt\/)?blog\/?$/.test(new URL(page).pathname),
+    }),
     mdx(),
     icon({
       // Local SVG icons (used as <Icon name="file-name" />) live next to the other assets.
