@@ -22,7 +22,6 @@ image: '../../../assets/images/crafts/amigurumi-dog.webp'
 | Abrev. | Fio      |
 | ------ | -------- |
 | ma     | marrom   |
-| cr     | creme    |
 | be     | bege     |
 | br     | branco   |
 | az     | azul     |
@@ -42,13 +41,13 @@ Para o corpo, use fio bege (be), azul (az) e fio branco (br).
 7. Carreira 7: [5 pb, aum] x 6 (42)
 8. Carreira 8: [6 pb, aum] x 6 (48)
 9. Carreiras 9–23: 1 pb em cada ponto (48)
-10. Carreiras 24–25: mude para o fio creme (cr), 1 pb em cada ponto (48)
+10. Carreiras 24–25: mude para o fio branco (br), 1 pb em cada ponto (48)
 11. Carreiras 26–27: mude para o fio azul, 1 pb em cada ponto (48)
-12. Carreiras 28–29: mude para o fio creme (cr), 1 pb em cada ponto (48)
+12. Carreiras 28–29: mude para o fio branco (br), 1 pb em cada ponto (48)
 13. Carreiras 30–31: mude para o fio azul, 1 pb em cada ponto (48)
-14. Carreiras 32–33: mude para o fio creme (cr), 1 pb em cada ponto (48)
+14. Carreiras 32–33: mude para o fio branco (br), 1 pb em cada ponto (48)
 15. Carreiras 34–35: mude para o fio azul, 1 pb em cada ponto (48)
-16. Carreiras 36–37: mude para o fio creme (cr), 1 pb em cada ponto (48)
+16. Carreiras 36–37: mude para o fio branco (br), 1 pb em cada ponto (48)
 17. Carreira 38: mude para o fio azul, [6 pb, dim] x 6 (42)
 18. Carreira 39: 1 pb em cada pt (42)
 19. Carreira 40: [5 pb, dim] x 6 (36)
@@ -101,7 +100,7 @@ Para as patas dianteiras, use o fio bege (be).
 6. Carreira 6: somente nas alças de trás, faça pb em cada ponto (24)
 7. Carreira 7: dim x 6, 12 pb (18)
 8. Carreira 8: dim x 3, 12 pb (15)
-9. Mude para o fio creme (cr)
+9. Mude para o fio branco (br)
 10. Carreiras 9–10: 1 pb em cada pt (15)
 11. Mude para o fio azul
 12. Carreiras 11–12: 1 pb em cada pt (15)
