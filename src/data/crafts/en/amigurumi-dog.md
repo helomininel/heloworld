@@ -179,4 +179,4 @@ For the bow tie, use red (rd).
 
 ## Sources
 
-This pattern comes from the "Home Creation Kit de Ganchillo / Kit de Croché", bought at Aldi in Portugal.
+This pattern comes from the "Home Creation Kit de Crochê" (Aldi).

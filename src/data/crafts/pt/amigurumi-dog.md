@@ -175,4 +175,4 @@ Para a gravata, use o fio vermelho (vm).
 
 ## Fontes
 
-Este padrão vem do "Home Creation Kit de Ganchillo / Kit de Croché", comprado no Aldi em Portugal.
+Este padrão vem do "Home Creation Kit de Crochê" (Aldi).
